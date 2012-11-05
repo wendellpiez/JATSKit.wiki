@@ -5,6 +5,11 @@ Welcome to the oXygenJATSframework wiki --
 * How to extend it
 * Feature requests / developers' discussion 
 
+For all matters related to JATS:
+* JATS home page at http://jats.nlm.nih.gov/
+* JATS Wiki at http://webservices.itcs.umich.edu/mediawiki/jats/index.php/Main_Page
+* JATS-List at http://www.mulberrytech.com/lists/jats-list
+
 ## What's the JATS framework for oXygen
 
 Licensed users of oXygen XML Editor or Author (http://oxygenxml.com) who wish to work in the JATS format
@@ -12,7 +17,6 @@ or with JATS-formatted data (conformant to the current JATS DTDs) can take advan
 
 Support for BITS 0.2, the book-description format (draft of Oct 2012), designed to be compatible with JATS, is included as a bonus.
 
-JATS is described here: http://jats.nlm.nih.gov/
 
 ## What's in it
 
