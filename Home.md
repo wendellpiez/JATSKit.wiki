@@ -7,13 +7,30 @@ Welcome to the oXygenJATSframework wiki --
 
 ## What's the JATS framework for oXygen
 
-Users of the current JATS DTDs (version 1.0, version 0.2 of BITS) can take advantage of CSS stylesheets (for authoring) and XSLT transformations (for production of HTML and other outputs) bundled in a framework that recognizes these document types by their Formal Public Identifiers (FPIs).
+Licensed users of oXygen XML Editor or Author (http://oxygenxml.com) who wish to work in the JATS format
+or with JATS-formatted data (conformant to the current JATS DTDs) can take advantage of CSS stylesheets (for authoring) and XSLT transformations (for production of HTML and other outputs) bundled in a framework that recognizes these document types by their Formal Public Identifiers (FPIs).
+
+Support for BITS 0.2, the book-description format (draft of Oct 2012), designed to be compatible with JATS, is included as a bonus.
 
 ## What's in it
-jats
-  css
-  O2-DTD
-  templates
+
+CSS stylesheets for editing JATS data in oxgyen Author, the formatted "pretty" view of the editor.
+
+Derivative copies of the DTDs, JATS versions 1.0 in five variants
+  Authoring ("Orange")
+  Publishing ("Blue"), with and without OASIS tables
+  Archiving ("Green"), with and without OASIS tables
+Plus
+  BITS 0.2 draft book description format
+
+
+Document templates for starting instances of each of these are available from File/New
+  article (valid to Orange)
+  article (valid to Blue with JATS tables)
+  article (valid to Gree, with JATS tables)
+  Book (valid to BITS 0.2)
+
+(Please note that JATS tables closely resemble HTML tables.)
 
 ## How to extend it
 
