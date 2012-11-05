@@ -12,6 +12,8 @@ or with JATS-formatted data (conformant to the current JATS DTDs) can take advan
 
 Support for BITS 0.2, the book-description format (draft of Oct 2012), designed to be compatible with JATS, is included as a bonus.
 
+JATS is described here: http://jats.nlm.nih.gov/
+
 ## What's in it
 
 CSS stylesheets for editing JATS data in oxgyen Author, the formatted "pretty" view of the editor.
@@ -22,7 +24,6 @@ CSS stylesheets for editing JATS data in oxgyen Author, the formatted "pretty" v
   * Archiving ("Green"), with and without OASIS tables
   * (Plus) BITS 0.2 (draft book description format)
 
-
 Document templates for starting instances of each of these are available from `File/New`
 *   article (valid to Orange)
 *   article (valid to Blue with JATS tables)
@@ -31,9 +32,13 @@ Document templates for starting instances of each of these are available from `F
 
 (Please note that JATS tables closely resemble HTML tables.)
 
+### Preview stylesheets for HTML and PDF production
+
+Prewired with a scenario for HTML preview production using the NLM/NCBI JATS Preview stylesheets (https://github.com/NCBITools/JATSPreviewStylesheets).
+
 ## How to extend it
 
-oXygen has a nice video on how to set up a framework, which explains everything. (They even use an earlier version of JATS as their example: not bad!)
+oXygen has a nice video on how to set up a framework, which explains everything. (They even use an earlier version of JATS as their example: not bad!) Costin Sandoi does an excellent job explaining everything at http://www.oxygenxml.com/demo/FrameworkConfiguration.html.
 
 You can add to or replace CSS or XSLT. Or you can perform routine modifications to support your own use of JATS. For example, if you have your own stylesheets (or only your own profiles for the Preview stylesheets included) you can add transformation scenarios to use them.
 
@@ -41,4 +46,4 @@ You can add support for older JATS DTDs. (Only the JATS 1.0 DTD, backward-compat
 
 ## Feature requests / developers' discussion
 
-Write to the JATS-List at www.mulberrytech.com if you have ideas or proposals, of if you want to volunteer to implement.
+Write to the JATS-List at www.mulberrytech.com if you have ideas or requests, or if you want to volunteer to implement.
