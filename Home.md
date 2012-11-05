@@ -16,19 +16,19 @@ Support for BITS 0.2, the book-description format (draft of Oct 2012), designed 
 
 CSS stylesheets for editing JATS data in oxgyen Author, the formatted "pretty" view of the editor.
 
-Derivative copies of the DTDs, JATS versions 1.0 in five variants
-  Authoring ("Orange")
-  Publishing ("Blue"), with and without OASIS tables
-  Archiving ("Green"), with and without OASIS tables
-Plus
-  BITS 0.2 draft book description format
+* Derivative copies of the DTDs, JATS versions 1.0 in five variants
+*   Authoring ("Orange")
+*   Publishing ("Blue"), with and without OASIS tables
+*   Archiving ("Green"), with and without OASIS tables
+*   Plus
+*     BITS 0.2 draft book description format
 
 
-Document templates for starting instances of each of these are available from File/New
-  article (valid to Orange)
-  article (valid to Blue with JATS tables)
-  article (valid to Gree, with JATS tables)
-  Book (valid to BITS 0.2)
+Document templates for starting instances of each of these are available from `File/New`
+*   article (valid to Orange)
+*   article (valid to Blue with JATS tables)
+*   article (valid to Gree, with JATS tables)
+*   Book (valid to BITS 0.2)
 
 (Please note that JATS tables closely resemble HTML tables.)
 
