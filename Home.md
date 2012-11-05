@@ -18,7 +18,7 @@ JATS is described here: http://jats.nlm.nih.gov/
 
 ### CSS stylesheets for editing JATS data in oxgyen Author, the formatted "pretty" view of the editor.
 
-### Derivative copies of the DTDs, JATS versions 1.0 in five variants
+### Derivative copies of the DTDs, JATS versions 1.0 in several variants
 * Authoring ("Orange")
 * Publishing ("Blue"), with and without OASIS tables
 * Archiving ("Green"), with and without OASIS tables
