@@ -16,7 +16,7 @@ More and better buttons on the Author toolbar would be good. In particular:
 
 * Specialized functionalities for books? (when the document element is `book`)
 
-CSS -- take advantages of new editing widgets available in oXygen?
+CSS -- take (more) advantage of new editing widgets available in oXygen?
 
 What functionalities are available in other frameworks that would be good to have?
 
