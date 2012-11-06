@@ -66,6 +66,8 @@ You can add to or replace CSS or XSLT. Or you can perform routine modifications 
 
 ## Feature requests / developers' discussion
 
-Write to me or to the JATS-List at www.mulberrytech.com if you have ideas or requests, or to volunteer to implement.
+See [[Plans]] for plans.
+
+Or write to me or to the JATS-List at www.mulberrytech.com if you have ideas or requests, or to volunteer to implement.
 
 -- Wendell Piez (wapiez -at- wendellpiez -dot- com)
