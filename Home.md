@@ -20,6 +20,8 @@ For oXygen XML editor:
 Licensed users of oXygen XML Editor or Author (http://oxygenxml.com) who wish to work in the JATS format
 or with JATS-formatted data can take advantage of CSS stylesheets (for authoring) and XSLT transformations (for production of HTML and other outputs) bundled in a framework that recognizes these document types by their Formal Public Identifiers (FPIs).
 
+The framework was developed and tested with oXygen 14.1.
+
 Support for BITS 0.2, the book-description format (draft of Oct 2012), designed to be compatible with JATS, is included as a bonus.
 
 ## How it works
