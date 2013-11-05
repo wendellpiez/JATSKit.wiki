@@ -31,7 +31,7 @@ Two methods are available. Which is better for you depends on you.
 
 ### File copying
 
-Unzip the distribution and copy it into the `frameworks` folder of your oXygen installation. If you use this method, consider renaming the directory from 'oXygenJATSframework' to 'JATS', as this will look better in oXygen's interfaces.
+Download and unzip the distribution and copy it into the `frameworks` folder of your oXygen installation. If you use this method, consider renaming the directory from 'oXygenJATSframework' to 'JATS', as this will look better in oXygen's interfaces.
 
 ### Install as oXygen framework Add-on
 
@@ -42,13 +42,13 @@ This is a good way to go if you wish oXygen to be able to receive updates to the
 
 ## How it works
 
-Once the framework is available in oXygen (simply copy the JATS directory in the distribution into the frameworks folder of your oXygen installation), oXygen will recognize as JATS any document whose DOCTYPE declaration includes an FPI (Formal Public Identifier) starting with the string "-//NLM//DTD". Given this binding, oXygen will
+Once the framework is available in oXygen, oXygen will recognize as JATS any document whose DOCTYPE declaration includes an FPI (Formal Public Identifier) starting with the string "-//NLM//DTD". Given this binding, oXygen will
 
-* Provide CSS stylesheet(s) for two views, "Clean" and "Labelled", in the Author view.
-* Provide a transformation scenario for HTML conversion.
+* Provide CSS stylesheets for two views, "Clean" and "Labelled", in the Author view.
+* Provide a transformation scenario for a preview conversion into HTML. (And you can add scenarios to call other transformations, either those provided or your own.)
 * For the current versions of JATS (NISO JATS 1.0 and BITS 0.2), an optimized DTD is provided which supplies content for oXygen tooltips (content completion) when inserting elements. (This feature is not available for older versions of the NLM DTDs. Instead, your own DTD will be used in the normal way.)
 
-The framework can be extended to provide more transformation or validation scenarios or to recognize other DTDs. (The details of how this is best done will depend on the particulars of your organization and uses. Feel free to ask on JATS-List or the oXygen Users List.)
+The framework can be extended to provide more transformation or validation scenarios or to recognize other DTDs. The details of how this is best done will depend on the particulars of your organization and uses. Feel free to ask on JATS-List or the oXygen Users List.
 
 ## What's in it
 
@@ -78,7 +78,7 @@ The entire set of Preview stylesheets is also in the distribution, for those who
 
 ## How to extend it
 
-oXygen has a nice video on how to set up a framework. (They even use an earlier version of JATS as their example: not bad!) Costin Sandoi does an excellent job explaining everything at http://www.oxygenxml.com/demo/FrameworkConfiguration.html. Of course, you modify an existing framework in much the same way as you create a new one.
+oXygen has a nice video on how to set up a framework. (They even use an earlier version of JATS as their example: not bad!) Costin Sandoi explains everything at http://www.oxygenxml.com/demo/FrameworkConfiguration.html. Of course, you modify an existing framework in much the same way as you create a new one.
 
 You can add to or replace CSS or XSLT. Or you can perform routine modifications to support your own use of JATS. For example, if you have your own stylesheets (or your own profiles for the Preview stylesheets included) you can add transformation scenarios to use them.
 
