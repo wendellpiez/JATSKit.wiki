@@ -1,6 +1,7 @@
 Welcome to the oXygenJATSframework wiki --
 
 * What's the JATS framework for oXygen
+* How to install it
 * What's in it
 * How to extend it
 * Feature requests / developers' discussion 
@@ -23,6 +24,21 @@ or with JATS-formatted data can take advantage of CSS stylesheets (for authoring
 Support for BITS 0.2, the book-description format (draft of Oct 2012), designed to be compatible with JATS, is included as a bonus.
 
 The framework was developed and tested with oXygen 14.1.
+
+## How to install it
+
+Two methods are available. Which is better for you depends on you.
+
+### File copying
+
+Unzip the distribution and copy it into the `frameworks` folder of your oXygen installation. If you use this method, consider renaming the directory from 'oXygenJATSframework' to 'JATS', as this will look better in oXygen's interfaces.
+
+### Install as oXygen framework Add-on
+
+This is a good way to go if you wish oXygen to be able to receive updates to the JATS framework, or to restore the framework after an oXygen upgrade.
+
+1. In oXygen **Options/Preferences/Add-ons**, add a new Site URL: `https://github.com/wendellpiez/oXygenJATSframework/raw/master/oXygenJATSframework.xml`.
+2. In **Help/Manage Add-ons**, from the Install/Update tab, select the JATS add-on and click `Install`
 
 ## How it works
 
