@@ -1,15 +1,20 @@
-Detailed development punchlist for September 2015 enhancements
+A more detailed development punchlist for September 2015 enhancements
 
-BITS integration
-  acquire and integrate latest DTDs
-  review current CSS and stylesheets for BITS coverage
-  build and test sample document
-  assess requirements for HTML, XSL-FO extension
+* BITS integration
+  * acquire and integrate latest DTDs
+  * review current CSS and stylesheets for BITS coverage
+  * build and test sample document
+  * assess requirements for HTML, XSL-FO extension
+    * single-file output
+    * mini-site output for BITS (configure which book-parts become pages)
+  * prioritize and implement these
+  * EPUB support
 
-oXygen UI extension
+* oXygen UI extension
   Assess functional requirements and opportunities, prioritize and implement
   Some possible features are listed on the [[Plans]] page.
 
+* Schematron? E.g., JATS4R?
 
 ## Feature requests
 
