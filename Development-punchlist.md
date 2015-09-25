@@ -10,9 +10,8 @@ A more detailed development punchlist for September 2015 enhancements
   * prioritize and implement these
   * EPUB support
 
-* oXygen UI extension
-  Assess functional requirements and opportunities, prioritize and implement
-  Some possible features are listed on the [[Plans]] page.
+* oXygen UI extension:
+  Assess functional requirements and opportunities, prioritize and implement.
 
 * Schematron? E.g., JATS4R?
 
