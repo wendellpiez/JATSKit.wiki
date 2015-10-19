@@ -1,5 +1,11 @@
 Welcome to the oXygenJATSframework wiki --
 
+To do:
+- [ ] See JATSKit [[ToDoList]]
+- [ ] Update this page for JATSKit
+
+### (Old content still mostly correct) ###
+
 * What's the JATS framework for oXygen
 * How to install it
 * What's in it
