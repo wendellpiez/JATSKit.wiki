@@ -11,6 +11,7 @@
 - [ ] Finish EPUB3 support
   - [ ] OPF, NCX files
   - [ ] Title page, colophon, etc. etc.
+- [ ] Update docs include XML samples
 - [ ] Assemble a broad representation of sample files?
 - [ ] CSS
   - [ ] One-page HTML using JATS-preview XSLT
