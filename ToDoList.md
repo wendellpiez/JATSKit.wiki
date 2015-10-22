@@ -28,5 +28,8 @@
   * Insert graphics and figures, with widgets for image selection
   * Support for editing tables -- JATS (HTML) tables and/or OASIS tables depending on ... DTD?
 - [ ] Schematron? E.g., JATS4R?
+    * Graphics: base names must be unique (no like-named graphics in different locations) since their locations are flattened in the EPUB
+    * Support (only) `jpeg`, `jpg`, `png` and `svg` formats.
+      
 
 What functionalities are available in other frameworks that would be good to have?
