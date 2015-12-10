@@ -22,9 +22,6 @@
   - [ ] Web site XHTML
   - [ ] Inside EPUB
   - [ ] Book apparatus as well as contents
-- [ ] Extend JATS Preview XSLT (`bits-preview.xsl`)
-  - [ ] Layer over `jats-preview.xsl` to make a single page preview of BITS
-  - [ ] And - should this module be pushed upstream?
 - [ ] EPUB XSLT
   - [ ] Extend to handle JATS not only BITS (map JATS into BITS with single book-part)
 - [ ] EPUB book cover? SVG?
