@@ -6,6 +6,7 @@
   - [ ] Test
 - [ ] `jatskit-html.xsl` (or whatever it is) extending `jats-preview.xsl` to handle BITS (single page)
   - [ ] Wire project to use this stylesheet (JATS will fall through it).
+  - [ ] Provide project with Transformation Scenarios to call it in both 'warning' and 'no warning' modes.
 - [ ] `jatskit-split.xsl`
   - [ ] Build multi-level book-part splitting
   - [ ] XSLT to produce links to nested book-parts
