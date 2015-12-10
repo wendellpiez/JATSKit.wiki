@@ -1,16 +1,19 @@
+
 - [x] Finish framing out ebook mockup / EPUB apparatus incl ToC, metadata, colophon
 - [ ] Confirm the kit is ready for testing outside any oXygen project
   - [x] Migrate project transformation scenarios to framework
   - [ ] Update framework document type bindings (FPIs?)
   - [ ] Test
-- [ ] Test multi-level book-part splitting
+- [ ] `jatskit-split.xsl`
+  - [ ] Build multi-level book-part splitting
   - [ ] XSLT to produce links to nested book-parts
+  - [ ] Also map in JATS documents to BITS (a book with one book-part)
 - [ ] Element coverage assessment
-  - [ ] XProc event log pipeline
-  - [ ] XSLT to emit events (filter anything noteworthy)
-  - [ ] XSLT enhancements
+  - [ ] Insert XProc event log pipeline?
+    - [ ] Normalize stylesheet will strip this stuff out, while it is siphoned elsewhere
+  - [ ] Systematically test various element sets (metadata, inline, block level, figures / tables)
 - [ ] Update docs include XML samples
-- [ ] Assemble a broad representation of sample files?
+- [ ] Assemble (and test) a broad representation of sample files?
 - [ ] CSS
   - [ ] One-page HTML using JATS-preview XSLT
   - [ ] Web site XHTML
@@ -33,6 +36,7 @@
   * Support for editing tables -- JATS (HTML) tables and/or OASIS tables depending on ... DTD?
   * More Schematron / QuickFix
 - [ ] More templates / schematron? E.g., JATS4R?
+- [ ] Keep in mind that all this could amount to more than a single full-time job
       
 
 What functionalities are available in other frameworks that would be good to have?
