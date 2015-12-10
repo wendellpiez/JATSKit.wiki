@@ -4,7 +4,7 @@ In the `develop` branch, a version supporting JATS 1.1 and BITS 2.0 is underway.
 
 At some point these documents will also be extended.
 
-For now, a couple of notes on plans with regard to current limitations in the development branch, which need to be resolved and/or documented:
+For now, a couple of notes on plans with regard to current limitations in the development branch, which need to be resolved and/or documented (a start at this appears on the page [[Limitations]]):
 
 * EPUB3 is coming out, with EPubChecker (inside oXygen XML) as a validator for same. There may be reasons to wish to produce EPUB2 instead, or at any rate a backward-compatible EPUB3. Consider that the use case is probably mainly demonstration with a secondary use as as a platform for further development; i.e. JATSKit is not an OOTB "solution". However, if oXygen users needed EPUB2, we could provide it (subject to limitations including SVG and MathML support).
 
