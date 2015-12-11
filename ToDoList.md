@@ -4,24 +4,25 @@
   - [x] Migrate project transformation scenarios to framework
   - [ ] Update framework document type bindings (FPIs?)
   - [ ] Test
-- [ ] `jatskit-html.xsl` (or whatever it is) extending `jats-preview.xsl` to handle BITS (single page)
-  - [ ] Wire project to use this stylesheet (JATS will fall through it).
-  - [ ] Provide project with Transformation Scenarios to call it in both 'warning' and 'no warning' modes.
+- [x] `jatskit-html.xsl` (or whatever it is) extending `jats-preview.xsl` to handle BITS (single page)
+  - [x] Wire project to use this stylesheet (JATS will fall through it).
+  - [x] Provide project with Transformation Scenarios to call it in both 'warning' and 'no warning' modes.
 - [ ] `jatskit-split.xsl`
-  - [ ] Build multi-level book-part splitting
-  - [ ] XSLT to produce links to nested book-parts
+  - [ ] Build and test multi-level book-part splitting
+  - [ ] XSLT to produce links to nested book-parts? (Or silently drop, expecting navigation features to work.)
+  - [ ] Test all navigation including in ebook mockup display
   - [ ] Also map in JATS documents to BITS (a book with one book-part)
-- [ ] Element coverage assessment
+- [ ] Element coverage assessment (when DTDs are ready)
   - [ ] Insert XProc event log pipeline?
     - [ ] Normalize stylesheet will strip this stuff out, while it is siphoned elsewhere
   - [ ] Systematically test various element sets (metadata, inline, block level, figures / tables)
 - [ ] Update docs include XML samples
 - [ ] Assemble (and test) a broad representation of sample files?
-- [ ] CSS
-  - [ ] One-page HTML using JATS-preview XSLT
-  - [ ] Web site XHTML
-  - [ ] Inside EPUB
-  - [ ] Book apparatus as well as contents
+- [x] CSS
+  - [x] One-page HTML using JATS-preview XSLT
+  - [x] Web site XHTML
+  - [x] Inside EPUB
+  - [x] Book apparatus as well as contents
 - [ ] EPUB XSLT
   - [ ] Extend to handle JATS not only BITS (map JATS into BITS with single book-part)
 - [ ] EPUB book cover? SVG?
@@ -37,6 +38,5 @@
   * More Schematron / QuickFix
 - [ ] More templates / schematron? E.g., JATS4R?
 - [ ] Keep in mind that all this could amount to more than a single full-time job
-      
 
 What functionalities are available in other frameworks that would be good to have?
