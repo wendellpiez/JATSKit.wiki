@@ -1,4 +1,5 @@
 
+- [ ] Framework signature to avoid oXygen warning popup when installing?
 - [x] Finish framing out ebook mockup / EPUB apparatus incl ToC, metadata, colophon
 - [ ] Confirm the kit is ready for testing outside any oXygen project
   - [x] Migrate project transformation scenarios to framework
@@ -29,6 +30,7 @@
 - [ ] Update DTDs (wait for JATS 1.1, BITS 2.0)
   - [ ] Update element content completion support for new DTDs (see `styleguide` directory for models)
   - [ ] confirm any sample file validity to new DTDs
+- [ ] Document how to add your own DTDs, XSLTs, CSSs to (a copy of) the framework
 - [ ] XSL-FO for BITS
 - [ ] Further oXygen UI enhancements. Possibles:
   * Buttons to insert block-level elements of various kinds including lists
