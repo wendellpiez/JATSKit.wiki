@@ -9,9 +9,10 @@
   - [x] Wire project to use this stylesheet (JATS will fall through it).
   - [x] Provide project with Transformation Scenarios to call it in both 'warning' and 'no warning' modes.
 - [ ] `jatskit-split.xsl`
-  - [ ] Build and test multi-level book-part splitting
-  - [ ] XSLT to produce links to nested book-parts? (Or silently drop, expecting navigation features to work.)
-  - [ ] Test all navigation including in ebook mockup display
+  - [x] Build and test multi-level book-part splitting
+  - [x] XSLT to produce links to nested book-parts? (Or silently drop, expecting navigation features to work.)
+  - [x] Test all navigation including in ebook mockup display
+  - [ ] More testing of all these!
   - [ ] Also map in JATS documents to BITS (a book with one book-part)
 - [ ] Element coverage assessment (when DTDs are ready)
   - [ ] Insert XProc event log pipeline?
