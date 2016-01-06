@@ -1,3 +1,8 @@
+The main branch of JATSKit is a stable copy of the oXygen framework as of late 2015.
+
+The `develop` branch is where the framework is being updated to cover current versions of JATS and BITS (not quite yet released as of this writing) while extending its functionalities in e.g. authoring or preview/proof generation. For example, producing EPUB versions of BITS books or JATS articles.
+
+This punchlist describes current work in the `develop` branch.
 
 - [ ] Framework signature to avoid oXygen warning popup when installing?
 - [x] Finish framing out ebook mockup / EPUB apparatus incl ToC, metadata, colophon
