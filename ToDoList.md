@@ -38,6 +38,11 @@ This punchlist describes current work in the `develop` branch.
   - [ ] confirm any sample file validity to new DTDs
 - [ ] Document how to add your own DTDs, XSLTs, CSSs to (a copy of) the framework
 - [ ] XSL-FO for BITS
+- [ ] MathML3
+  - [ ] XSL-FO via AH
+  - [ ] MathJax call for browsers?
+  - [ ] EPUB options?
+  - [ ] MathML2 > MathML3 filter/stub?
 - [ ] Further oXygen UI enhancements. Possibles:
   * Buttons to insert block-level elements of various kinds including lists
   * Same for (some) inline elements
