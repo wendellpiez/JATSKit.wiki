@@ -4,11 +4,17 @@ In the `develop` branch, the framework is being updated to cover current version
 
 This punchlist describes current work in the `develop` branch.
 
+- [ ] Update DTDs to current
+  - [ ] Extend catalog with docs on further extension
+  - [ ] Update framework document type bindings (FPIs?)
+  - [ ] confirm any sample file validity to new DTDs
+  - [ ] Update element content completion support for new DTDs (see `styleguide` directory for models)
+- [ ] Document how to add your own DTDs, XSLTs, CSSs to (a copy of) the framework
+
 - [ ] Framework signature to avoid oXygen warning popup when installing?
 - [x] Finish framing out ebook mockup / EPUB apparatus incl ToC, metadata, colophon
 - [ ] Confirm the kit is ready for testing outside any oXygen project
   - [x] Migrate project transformation scenarios to framework
-  - [ ] Update framework document type bindings (FPIs?)
   - [ ] Test
 - [x] `jatskit-html.xsl` (or whatever it is) extending `jats-preview.xsl` to handle BITS (single page)
   - [x] Wire project to use this stylesheet (JATS will fall through it).
@@ -33,10 +39,6 @@ This punchlist describes current work in the `develop` branch.
 - [ ] EPUB XSLT
   - [ ] Extend to handle JATS not only BITS (map JATS into BITS with single book-part)
 - [ ] EPUB book cover? SVG?
-- [ ] Update DTDs (wait for JATS 1.1, BITS 2.0)
-  - [ ] Update element content completion support for new DTDs (see `styleguide` directory for models)
-  - [ ] confirm any sample file validity to new DTDs
-- [ ] Document how to add your own DTDs, XSLTs, CSSs to (a copy of) the framework
 - [ ] XSL-FO for BITS
 - [ ] MathML3
   - [ ] XSL-FO via AH
