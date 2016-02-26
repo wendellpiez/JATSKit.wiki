@@ -5,6 +5,7 @@ In the `develop` branch, the framework is being updated to cover current version
 This punchlist describes current work in the `develop` branch.
 
 - [ ] Update DTDs to current
+  - [ ] Blue 1.1, Orange 1.1, Book 2.0
   - [ ] Extend catalog with docs on further extension
   - [ ] Update framework document type bindings (FPIs?)
   - [ ] confirm any sample file validity to new DTDs
