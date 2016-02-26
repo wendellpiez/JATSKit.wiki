@@ -5,13 +5,13 @@ In the `develop` branch, the framework is being updated to cover current version
 This punchlist describes current work in the `develop` branch.
 
 - [ ] Update DTDs to current
-  - [ ] Blue 1.1, Orange 1.1, Book 2.0
+  - [x] Blue 1.1, Orange 1.1, Book 2.0
   - [x] Extend catalog with docs on further extension (was able to use provided catalogs)
-  - [ ] Migrate new file templates and samples to new FPIs
-  - [ ] Update framework document type bindings (FPIs?)
+  - [x] Migrate new file templates and samples to new FPIs
+  - [x] Update framework document type bindings (FPIs?)
   - [ ] confirm any sample file validity to new DTDs
   - [ ] Update element content completion support for new DTDs (see `styleguide` directory for models)
-- [ ] Document how to add your own DTDs, XSLTs, CSSs to (a copy of) the framework
+- [x] Document how to add your own DTDs, XSLTs, CSSs to (a copy of) the framework
 
 - [ ] Framework signature to avoid oXygen warning popup when installing?
 - [x] Finish framing out ebook mockup / EPUB apparatus incl ToC, metadata, colophon
