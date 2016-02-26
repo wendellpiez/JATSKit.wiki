@@ -1,18 +1,26 @@
 ### Supported DTD versions have the following FPIs:
 
-* `-//NLM//DTD JATS (Z39.96) Journal Publishing DTD v1.1 20151215//EN` ('1.1 Blue')
-* `-//NLM//DTD JATS (Z39.96) Article Authoring DTD v1.1 20151215//EN` ('1.1 Orange' or 'Authoring')
+* `-//NLM//DTD JATS (Z39.96) Journal Publishing DTD with MathML3 v1.1 20151215//EN` (`1.1 Blue`)
+* `-//NLM//DTD JATS (Z39.96) Journal Publishing DTD with OASIS Tables with MathML3 v1.1 20151215//EN` (1.1 Blue with both table types)
+* `-//NLM//DTD JATS (Z39.96) Article Authoring DTD with MathML3 v1.1 20151215//EN` ('1.1 Orange' or 'Authoring')
 * `-//NLM//DTD BITS Book Interchange DTD v2.0 20151225//EN` ('2.0 Book')
+* `-//NLM//DTD BITS Book Interchange DTD with OASIS and XHTML Tables v2.0 20151225//EN` ('2.0 Book' with both table types)
 
-There are templates to create each of these.
+There are templates to create three of these, the versions with OASIS tables (which are supported in the JATSKit stylesheets).
 
-### Extending the JATSKit to support "NLM Green" (the 'Archiving DTD'), JATS 1.0, or older NLM DTD versions
+### Extending the JATSKit for other DTDs
+
+To support "NLM Green" (the 'Archiving DTD'), other JATS 1.1, JATS 1.0, or older NLM variants including local variants ...
 
 oXygen will associate the JATSKit framework with any document whose FPI matches the pattern `-//NLM//DTD*`  i.e. any 'NLM-flavored' DTD. This is a good thing, since you will get automatic bindings with stylesheets and logical processes for your documents, but it comes with a hiccup if JATSKit does not have a copy of your particular flavor of the NLM DTD.
 
-This includes the JATS Green DTD, even the current version 1.1, not because there is anything wrong with it, but simply because no development effort has gone into supporting the extra set of elements and structures in NLM Green (Archiving) - a larger set than in the versions covered (blue, orange, BITS).
+The symptom will be, that when a document with the characteristic FPI is opened, stylesheets and transformation scenarios will be available and will even function, albeit with gaps at the edges, while files will nonetheless trhow validation errors due to the system's being unable to find the file (top-level DTD entity) to which they nominally validate.
 
-In any case, adding support for any of these DTDs including local variants of NLM DTDs is as simple as adding an XML catalog for it (providing mappings via its identifiers to files on the system) to the framework. Create a local copy of JATSKit under the Document Types menu under *Options/Preferences*. Select your framework and hit the *Edit* button. From the panel, select the *Catalogs* tab. Edit it to add your `catalog.xml` file (or whatever it happens to be), which will tell oXygen where your DTD and components are to be found. (A copy of the DTD may be put in any convenient location including the framework, if you wish your extended framework to be portable within your organization.)
+Such an error is remedied either of two ways: a binding is provided for the file's correct DTD (easily enough done via catalog mechanism); or a file is migrated into a format whose binding is already recognized (which is often just as easy and may have other benefits.)
+
+DTDs for which this will happen include the JATS Green DTD, even the current version 1.1, not because there is anything wrong with it, but simply because no development effort has gone into supporting the extra set of elements and structures in NLM Green (Archiving) - a larger set than in the versions covered (blue, orange, BITS). Users of the Green DTD who wish to use JATSKit as a basis for developing a Green Toolkit - go for it!
+
+In any case, adding support to JATSKit for any of these DTDs including local variants of NLM DTDs is as simple as adding an XML catalog for it (providing mappings via its identifiers to files on the system) to the framework. Create a local copy of JATSKit under the Document Types menu under *Options/Preferences*. Select your framework and hit the *Edit* button. From the panel, select the *Catalogs* tab. Edit it to add your `catalog.xml` file (or whatever it happens to be), which will tell oXygen where your DTD and components are to be found. (A copy of the DTD may be put in any convenient location including the framework, if you wish your extended framework to be portable within your organization.)
 
 Test your catalog file by invoking documents with its top-level FPIs in a project with the framework turned off (to prevent collision over FPIs) to ensure that it works outside the framework, before binding it into the framework.
 
