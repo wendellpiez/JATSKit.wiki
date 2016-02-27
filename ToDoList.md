@@ -4,6 +4,7 @@ In the `develop` branch, the framework is being updated to cover current version
 
 This punchlist describes current work in the `develop` branch.
 
+- [ ] Prioritize among the following!
 - [ ] Update DTDs to current
   - [x] Blue 1.1, Orange 1.1, Book 2.0
   - [x] Extend catalog with docs on further extension (was able to use provided catalogs)
@@ -12,7 +13,7 @@ This punchlist describes current work in the `develop` branch.
   - [ ] confirm any sample file validity to new DTDs
   - [ ] Update element content completion support for new DTDs (see `styleguide` directory for models)
 - [x] Document how to add your own DTDs, XSLTs, CSSs to (a copy of) the framework
-
+- [ ] Schematron to check for version and warn when (article|book)/@dtd-version is unexpected
 - [ ] Update / rename `oXygenJATSframework.xml` as `jatskit.xml`
 - [ ] Framework signature to avoid oXygen warning popup when installing?
 
@@ -62,3 +63,5 @@ This punchlist describes current work in the `develop` branch.
 - [ ] Keep in mind that all this could amount to more than a single full-time job
 
 What functionalities are available in other frameworks that would be good to have?
+
+[ ] Towards release - merge `develop` branch into `master`; update wiki and docs
