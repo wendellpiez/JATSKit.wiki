@@ -13,14 +13,19 @@ This punchlist describes current work in the `develop` branch.
   - [ ] Update element content completion support for new DTDs (see `styleguide` directory for models)
 - [x] Document how to add your own DTDs, XSLTs, CSSs to (a copy of) the framework
 
+- [ ] Update / rename `oXygenJATSframework.xml` as `jatskit.xml`
 - [ ] Framework signature to avoid oXygen warning popup when installing?
+
 - [x] Finish framing out ebook mockup / EPUB apparatus incl ToC, metadata, colophon
+  - [ ] extend for JATS articles (singly or in groups?) - bind them to book-parts?
+  - [ ] final testing / smoothing
 - [ ] Confirm the kit is ready for testing outside any oXygen project
   - [x] Migrate project transformation scenarios to framework
   - [ ] Test
 - [x] `jatskit-html.xsl` (or whatever it is) extending `jats-preview.xsl` to handle BITS (single page)
   - [x] Wire project to use this stylesheet (JATS will fall through it).
   - [x] Provide project with Transformation Scenarios to call it in both 'warning' and 'no warning' modes.
+  - [ ] Test default scenarios for JATS and BITS samples valid to new DTDs
 - [ ] `jatskit-split.xsl`
   - [x] Build and test multi-level book-part splitting
   - [x] XSLT to produce links to nested book-parts? (Or silently drop, expecting navigation features to work.)
@@ -31,7 +36,7 @@ This punchlist describes current work in the `develop` branch.
   - [ ] Insert XProc event log pipeline?
     - [ ] Normalize stylesheet will strip this stuff out, while it is siphoned elsewhere
   - [ ] Systematically test various element sets (metadata, inline, block level, figures / tables)
-- [ ] Update docs include XML samples
+- [ ] Update docs including XML samples
 - [ ] Assemble (and test) a broad representation of sample files?
 - [x] CSS
   - [x] One-page HTML using JATS-preview XSLT
@@ -46,7 +51,7 @@ This punchlist describes current work in the `develop` branch.
   - [ ] XSL-FO via AH
   - [ ] MathJax call for browsers?
   - [ ] EPUB options?
-  - [ ] MathML2 > MathML3 filter/stub?
+  - [ ] MathML2 > MathML3 filter/stub? pass through either/both?
 - [ ] Further oXygen UI enhancements. Possibles:
   * Buttons to insert block-level elements of various kinds including lists
   * Same for (some) inline elements
