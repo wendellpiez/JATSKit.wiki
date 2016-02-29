@@ -10,10 +10,13 @@ This punchlist describes current work in the `develop` branch.
   - [x] Extend catalog with docs on further extension (was able to use provided catalogs)
   - [x] Migrate new file templates and samples to new FPIs
   - [x] Update framework document type bindings (FPIs?)
-  - [ ] confirm any sample file validity to new DTDs
-  - [ ] Update element content completion support for new DTDs (see `styleguide` directory for models)
+  - [ ] Extension framework for BITS (over/above JATS)
+  - [ ] Document how to make an extension framework for other species of NLM
+  - [ ] confirm sample file validity to new DTDs
+  - [ ] Update element content completion support for new DTDs (`styleguide` directory )
 - [x] Document how to add your own DTDs, XSLTs, CSSs to (a copy of) the framework
 - [ ] Schematron to check for version and warn when (article|book)/@dtd-version is unexpected
+  - [ ] Collect requirements for a "best practice" Schematron (e.g. migrating @pub-type etc.)?
 - [ ] Update / rename `oXygenJATSframework.xml` as `jatskit.xml`
 - [ ] Framework signature to avoid oXygen warning popup when installing?
 
