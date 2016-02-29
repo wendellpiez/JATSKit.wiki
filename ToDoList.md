@@ -14,7 +14,7 @@ This punchlist describes current work in the `develop` branch.
   - [ ] Document how to make an extension framework for other species of NLM
   - [ ] confirm sample file validity to new DTDs
   - [ ] Update element content completion support for new DTDs (`styleguide` directory )
-- [x] Document how to add your own DTDs, XSLTs, CSSs to (a copy of) the framework
+- [ ] Revisit documentation on copying / extending the framework
 - [ ] Schematron to check for version and warn when (article|book)/@dtd-version is unexpected
   - [ ] Collect requirements for a "best practice" Schematron (e.g. migrating @pub-type etc.)?
 - [ ] Update / rename `oXygenJATSframework.xml` as `jatskit.xml`
