@@ -10,19 +10,19 @@ This punchlist describes current work in the `develop` branch.
   - [x] Extend catalog with docs on further extension (was able to use provided catalogs)
   - [x] Migrate new file templates and samples to new FPIs
   - [x] Update framework document type bindings (FPIs?)
-  - [ ] Extension framework for BITS (over/above JATS)
-  - [ ] Document how to make an extension framework for other species of NLM
-  - [ ] confirm sample file validity to new DTDs
-  - [ ] Update element content completion support for new DTDs (`styleguide` directory )
-- [ ] Revisit documentation on copying / extending the framework
-- [ ] Schematron to check for version and warn when (article|book)/@dtd-version is unexpected
-  - [ ] Collect requirements for a "best practice" Schematron (e.g. migrating @pub-type etc.)?
+  - [x] Extension framework for BITS (over/above JATS) [Orange too]
+  - [x] Document how to make an extension framework for other species of NLM
+  - [x] confirm sample file validity to new DTDs
+  - [x] Update element content completion support for new DTDs (`styleguide` directory )
+- [x] Revisit documentation on copying / extending the framework [DTD-versions]
+- [ ] Collect requirements for a "best practice" Schematron (e.g. migrating @pub-type etc.)?
 - [ ] Update / rename `oXygenJATSframework.xml` as `jatskit.xml`
 - [ ] Framework signature to avoid oXygen warning popup when installing?
 
 - [x] Finish framing out ebook mockup / EPUB apparatus incl ToC, metadata, colophon
   - [ ] extend for JATS articles (singly or in groups?) - bind them to book-parts?
   - [ ] final testing / smoothing
+  - [ ] or instead, document this as a to-do for the future
 - [ ] Confirm the kit is ready for testing outside any oXygen project
   - [x] Migrate project transformation scenarios to framework
   - [ ] Test
