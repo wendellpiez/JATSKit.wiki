@@ -1,0 +1,34 @@
+# Installation
+
+Updated for v1.1!
+
+## How to install JATSKit
+
+Two methods are available. Which is better for you depends on you.
+
+### File copying
+
+Download and unzip the distribution and copy it into the frameworks folder of your oXygen installation.
+
+Or copy it to the folder of your choice and add this folder (the parent folder of the unpacked directory) to your Additional frameworks directories in oXygen (see *Options > Preferences > Document Type Association > Locations*).
+
+### Install as oXygen framework Add-on
+
+This is a good way to go if you wish oXygen to be able to receive updates to the JATS framework, or to restore the framework after an oXygen upgrade.
+
+In oXygen *Options > Preferences > Add-ons, add a new Site URL:
+
+https://github.com/wendellpiez/oXygenJATSframework/raw/master/oXygenJATSframework.xml.
+
+(Or try https://github.com/wendellpiez/oXygenJATSframework/raw/develop/oXygenJATSframework.xml.)
+
+Hit **Apply**.
+
+Once the framework is available in oXygen, oXygen will recognize as JATS any document whose DOCTYPE declaration includes an FPI (Formal Public Identifier) identified with the framework. (See [DTD-versions].) While this list is limited in the general distribution, it can easily be supplemented with bindings for your own DTD by extending the framework, as described on that page.
+
+When a document is recognized as associated with the main JATSKit framework or one of its extensions, oXygen will
+
+* Provide CSS stylesheets for several views.
+* Provide transformation scenario supporting conversions into HTML using the NLM "JATS Preview" stylesheets.
+* Provide tooltip documentation on elements and attributes, with links to the tag libraries on line for fuller explanations
+
