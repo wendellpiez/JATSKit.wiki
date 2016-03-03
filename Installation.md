@@ -16,13 +16,15 @@ Or copy it to the folder of your choice and add this folder (the parent folder o
 
 This is a good way to go if you wish oXygen to be able to receive updates to the JATS framework, or to restore the framework after an oXygen upgrade.
 
-In oXygen *Options > Preferences > Add-ons, add a new Site URL:
+In oXygen *Options > Preferences > Add-ons*, add a new Site URL:
 
-https://github.com/wendellpiez/oXygenJATSframework/raw/master/oXygenJATSframework.xml.
+https://github.com/wendellpiez/oXygenJATSframework/raw/develop/oXygenJATSframework.xml.
 
-(Or try https://github.com/wendellpiez/oXygenJATSframework/raw/develop/oXygenJATSframework.xml.)
+(Or try https://github.com/wendellpiez/oXygenJATSframework/raw/master/oXygenJATSframework.xml.)
 
 Hit **Apply**.
+
+oXygen may offer a Warning regarding an unsigned Add-on. Unfortunately since the distribution is managed through github, it can't be signed, so please click through this warning, saying **Continue Anyway**.
 
 Once the framework is available in oXygen, oXygen will recognize as JATS any document whose DOCTYPE declaration includes an FPI (Formal Public Identifier) identified with the framework. (See [DTD-versions].) While this list is limited in the general distribution, it can easily be supplemented with bindings for your own DTD by extending the framework, as described on that page.
 
