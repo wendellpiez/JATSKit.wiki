@@ -18,9 +18,9 @@ This is a good way to go if you wish oXygen to be able to receive updates to the
 
 In oXygen *Options > Preferences > Add-ons*, add a new Site URL:
 
-https://github.com/wendellpiez/oXygenJATSframework/raw/develop/oXygenJATSframework.xml.
+https://github.com/wendellpiez/JATSKit/raw/develop/oXygenJATSframework.xml.
 
-(Or try https://github.com/wendellpiez/oXygenJATSframework/raw/master/oXygenJATSframework.xml.)
+(Or try https://github.com/wendellpiez/JATSKit/raw/master/oXygenJATSframework.xml.)
 
 Hit **Apply**.
 
