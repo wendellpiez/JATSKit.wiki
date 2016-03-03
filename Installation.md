@@ -26,11 +26,8 @@ Hit **Apply**.
 
 oXygen may offer a Warning regarding an unsigned Add-on. Unfortunately since the distribution is managed through github, it can't be signed, so please click through this warning, saying **Continue Anyway**.
 
-Once the framework is available in oXygen, oXygen will recognize as JATS any document whose DOCTYPE declaration includes an FPI (Formal Public Identifier) identified with the framework. (See [DTD-versions].) While this list is limited in the general distribution, it can easily be supplemented with bindings for your own DTD by extending the framework, as described on that page.
+Once the framework is available in oXygen, oXygen will recognize as JATS any document whose `DOCTYPE` declaration (in the document prolog) includes an FPI (Formal Public Identifier) identified with the framework. (See the page [DTD versions](../DTD-Versions) for more specific info.) While the list of associated document types is limited in the general distribution, it can easily be supplemented with bindings for your own DTD by extending the framework, as described on that page.
 
-When a document is recognized as associated with the main JATSKit framework or one of its extensions, oXygen will
+When a document is recognized as associated with the main JATSKit framework or one of its extensions, oXygen will make the framework's various features (including display stylesheets, transformation scenarios, inline documentation etc.) available for that document. You will be able to tell it is working since "JATSKit" menu items will appear in these various places.
 
-* Provide CSS stylesheets for several views.
-* Provide transformation scenario supporting conversions into HTML using the NLM "JATS Preview" stylesheets.
-* Provide tooltip documentation on elements and attributes, with links to the tag libraries on line for fuller explanations
 
