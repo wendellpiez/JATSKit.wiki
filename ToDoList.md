@@ -30,6 +30,7 @@ This punchlist describes current work in the `develop` branch.
   - [x] Wire project to use this stylesheet (JATS will fall through it).
   - [x] Provide project with Transformation Scenarios to call it in both 'warning' and 'no warning' modes.
   - [ ] Test default scenarios for JATS and BITS samples valid to new DTDs
+  - [ ] Update CSS to handle BITS 1.0 book-meta elements
 - [ ] `jatskit-split.xsl`
   - [x] Build and test multi-level book-part splitting
   - [x] XSLT to produce links to nested book-parts? (Or silently drop, expecting navigation features to work.)
