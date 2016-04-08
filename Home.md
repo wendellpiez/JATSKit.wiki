@@ -1,12 +1,4 @@
-Welcome to the oXygenJATSframework wiki --
-
-To do:
-- [ ] See JATSKit [[ToDoList]]
-- [ ] Update this page for JATSKit
-
-### (Old content still mostly correct) ###
-
-* What's the JATS framework for oXygen
+* What's JATSKit, the JATS framework for oXygen
 * How to install it
 * What's in it
 * How to extend it
@@ -25,66 +17,62 @@ For oXygen XML editor:
 ## What's the JATS framework for oXygen
 
 Licensed users of oXygen XML Editor or Author (http://oxygenxml.com) who wish to work in the JATS format
-or with JATS-formatted data can take advantage of CSS stylesheets (for authoring) and XSLT transformations (for production of HTML and other outputs) bundled in a framework that recognizes these document types by their Formal Public Identifiers (FPIs).
+or with JATS-formatted data can take advantage of CSS stylesheets (for authoring) and XSLT transformations (for production of HTML and other outputs) bundled in a framework that recognizes these document types by their Formal Public Identifiers (FPIs). Included document types are JATS journal articles conformant to the Blue ("Publishing") and narrower Orange ("Authoring") XML formats, along with NLM BITS 2.0, a book description format built on the same infrastructure.
 
-Support for BITS 0.2, the book-description format (draft of Oct 2012), designed to be compatible with JATS, is included as a bonus.
-
-The framework was developed and tested with oXygen 14.1.
+The current version of the framework has been developed and tested with oXygen 17.1.
 
 ## How to install it
 
-Two methods are available. Which is better for you depends on you.
-
-### File copying
-
-Download and unzip the distribution and copy it into the `frameworks` folder of your oXygen installation. If you use this method, consider renaming the directory from 'oXygenJATSframework' to 'JATS', as this will look better in oXygen's interfaces.
-
-### Install as oXygen framework Add-on
-
-This is a good way to go if you wish oXygen to be able to receive updates to the JATS framework, or to restore the framework after an oXygen upgrade.
-
-1. In oXygen **Options/Preferences/Add-ons**, add a new Site URL: `https://github.com/wendellpiez/oXygenJATSframework/raw/master/oXygenJATSframework.xml`.
-2. In **Help/Manage Add-ons**, from the Install/Update tab, select the JATS add-on and click `Install`
-
-## How it works
-
-Once the framework is available in oXygen, oXygen will recognize as JATS any document whose DOCTYPE declaration includes an FPI (Formal Public Identifier) starting with the string "-//NLM//DTD". Given this binding, oXygen will
-
-* Provide CSS stylesheets for two views, "Clean" and "Labelled", in the Author view.
-* Provide a transformation scenario for a preview conversion into HTML. (And you can add scenarios to call other transformations, either those provided or your own.)
-* For the current versions of JATS (NISO JATS 1.0 and BITS 0.2), an optimized DTD is provided which supplies content for oXygen tooltips (content completion) when inserting elements. (This feature is not available for older versions of the NLM DTDs. Instead, your own DTD will be used in the normal way.)
-
-The framework can be extended to provide more transformation or validation scenarios or to recognize other DTDs. The details of how this is best done will depend on the particulars of your organization and uses. Feel free to ask on JATS-List or the oXygen Users List.
+GOTO [[Installation]]
 
 ## What's in it
 
 ### CSS stylesheets for editing JATS data in oXygen Author, the WYSIWYG-like, formatted "pretty" view of the editor.
 
-### Derivative copies of the DTDs, JATS versions 1.0 in several variants
-* Authoring ("Orange")
-* Publishing ("Blue"), with and without OASIS tables
-* Archiving ("Green"), with and without OASIS tables
-* (Plus) BITS 0.2 (draft book description format), also with and without OASIS tables
+CSS provides not only pretty formatting, but also widgetry for some elements, e.g. graphics and links. These include forms controls for things like ID assignments. CSS stylesheets can be switched in and out and used together or separately.
+
+### Copies of the DTDs, JATS versions 1.1 in several variants
+
+* Authoring ("Orange") with MathML3
+* Publishing ("Blue"), with and without OASIS tables and MathML3
+* BITS 2.0 (book description format), also with and without OASIS tables, and MathML3
 
 ### Document templates
 
 Starting new instances of each of these is available from `File/New`:
 * Article (valid to Orange)
-* Article (valid to Blue with JATS tables)
-* Article (valid to Green, with JATS tables)
-* Book (valid to BITS 0.2 with JATS tables)
+* Article (valid to Blue with either type of tables)
+* Book (valid to BITS 0.2 with either type of tables)
 
-(Please note that JATS tables closely resemble HTML tables.)
+### Schematron for specialized (QA) checking
+
+* Schematron rules are applied to check against certain extra-DTD constraints over and above the JATS content models, such as "top level `book-part` elements must all have IDs assigned". Some Schematron logic has actionable "quick fixes" associated. A "JATSKit QA" Schematron is provided as an example on which to build.
 
 ### Preview stylesheets for HTML and PDF production
 
-Prewired with a scenario for HTML preview production using the NLM/NCBI JATS Preview stylesheets (https://github.com/NCBITools/JATSPreviewStylesheets).
+Prewired scenarios for HTML preview production using adaptations of the NLM/NCBI JATS Preview stylesheets (https://github.com/NCBITools/JATSPreviewStylesheets).
 
-The entire set of Preview stylesheets is also in the distribution, for those who wish to set up and use others. In particular, if you have a capable XSL-FO formatter, you can set up oXygen to call it and generate PDF outputs from inside oXygen.
+Additionally, XSL-FO developers will find an entry point for supporting PDF production via an XSL-FO pathway.
 
-## How to extend it
+### Embedded documentation
 
-oXygen has a nice video on how to set up a framework. (They even use an earlier version of JATS as their example: not bad!) Costin Sandoi explains everything at http://www.oxygenxml.com/demo/FrameworkConfiguration.html. Of course, you modify an existing framework in much the same way as you create a new one.
+Documentation from the official Tag Libraries is integrated into the editor, with links to the official pages on line.
+
+### Refactoring transformations
+
+"Document-level refactoring" amounts to applying transformation logic at the file level to any file open in the editor or available on the file system, either singly or in batches. As demonstrations, JATSKit comes with refactoring operations to apply JATS/BITS FPIs (formal public identifiers) to documents as well as to rewrite ID values (and references to them) in JATS files.
+
+### Prototype EPUB3 production
+
+Got BITS? Go straight to EPUB3 using XProc inside oXygen. Again all the stylesheets can be tweaked and tuned to produce the transformation results exactly the way you want them - to facilitate this, another XProc pipeline in JATSKit will produce the same EPUB3 except 'unwrapped', a "mock ebook" as a static set of HTML resources you can read on your file system.
+
+### Smart paste
+
+Thanks to our friends at oXygen, the editor does better than you might think pasting arbitrary content from web pages or MS Word, into JATS documents. Again this is something subject to modification and improvement.
+
+## How to extend JATSKit
+
+oXygen has a nice video on how to set up a framework with a tour of framework internals. (They even use an earlier version of JATS as their example: not bad!) Costin Sandoi explains everything at http://www.oxygenxml.com/demo/FrameworkConfiguration.html. Of course, you modify an existing framework in much the same way as you create a new one.
 
 You can add to or replace CSS or XSLT. Or you can perform routine modifications to support your own use of JATS. For example, if you have your own stylesheets (or your own profiles for the Preview stylesheets included) you can add transformation scenarios to use them.
 
