@@ -33,15 +33,17 @@ GOTO [[Installation]]
 
 CSS provides not only pretty formatting, but also widgetry for some elements, e.g. graphics and links. These include forms controls for things like ID assignments. CSS stylesheets can be switched in and out and used together or separately.
 
-### Copies of the DTDs, JATS versions 1.1 in several variants
+### Copies of the DTDs, JATS version 1.1 in various forms:
 
 * Authoring ("Orange") with MathML3
 * Publishing ("Blue"), with and without OASIS tables and MathML3
 * BITS 2.0 (book description format), also with and without OASIS tables, and MathML3
 
+If you wish to use JATSKit with other DTDs, for example the "Green" DTDs or older JATS or NLM DTDs, the framework can be extended to support this. More details on how to do this are on the page on [[DTD Versions]].
+
 ### Document templates
 
-Starting new instances of each of these is available from `File/New`:
+Starting new instances of each of these is available from **File/New**:
 * Article (valid to Orange)
 * Article (valid to Blue with either type of tables)
 * Book (valid to BITS 0.2 with either type of tables)
