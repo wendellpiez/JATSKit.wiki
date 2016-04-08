@@ -2,7 +2,7 @@
 
 XML content recognized by JATSKit (as distributed) will be validated in the toolkit to current "standard" JATS/BITS models, namely NISO JATS 1.1, NLM BITS 2.0.
 
-As described in the [[DTDVersions]] page, JATSKit can be extended to include other DTDs as well, as long as you have a working DTD and a catalog. For JATSKit's own catalog, see file `lib/jatskit-catalog.xml`. Note that while using JATSKit on arbitrary document types may sometimes require some work "under the hood" to address gaps in functionality, that may be true in any case.
+As described in the [[DTD Versions]] page, JATSKit can be extended to include other DTDs as well, as long as you have a working DTD and a catalog. For JATSKit's own catalog, see file `lib/jatskit-catalog.xml`. Note that while using JATSKit on arbitrary document types may sometimes require some work "under the hood" to address gaps in functionality, that may be true in any case.
 
 JATSKit will generate EPUB3 not EPUB2 or other ebook formats. Its emitted HTML may not always actually be valid XHTML either, depending on exigencies.
 
