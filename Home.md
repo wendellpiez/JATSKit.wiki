@@ -1,3 +1,5 @@
+On this page:
+
 * What's JATSKit, the JATS framework for oXygen
 * How to install it
 * What's in it
