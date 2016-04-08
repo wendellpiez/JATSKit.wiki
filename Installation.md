@@ -24,7 +24,7 @@ You will also experience a hiccup when it is announced that "Not all selected Ad
 
 As the lead developer understands it (IANAL) the Apache 2.0 license essentially prohibits you from claiming IP over JATSKit or its parts but leaves you free to reuse and modify it as well as to share your modifications; of course contributors to JATSKit, or to its core components, in the past have included the US National Library of Medicine (NCBI); Mulberry Technologies, Inc.; Syncro Soft (developers of oXygen); and others including members of the community. It is to be hoped and encouraged that future developers will be inspired to do the same, and share alike.
 
-If you wish to help improve future versions of JATSKit see the [Contributing] page.
+If you wish to help improve future versions of JATSKit see the [[Contributing|Contributing]] page.
 
 ### Old-fashioned file copying
 
