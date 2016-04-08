@@ -62,7 +62,7 @@ Documentation from the official Tag Libraries is integrated into the editor, wit
 
 ### Refactoring transformations
 
-"Document-level refactoring" amounts to applying transformation logic at the file level to any file open in the editor or available on the file system, either singly or in batches. As demonstrations, JATSKit comes with refactoring operations to apply JATS/BITS FPIs (formal public identifiers) to documents as well as to rewrite ID values (and references to them) in JATS files.
+"Document-level refactoring" amounts to applying transformation logic at the file level to any file open in the editor or available on the file system, either singly or in batches. As demonstrations, JATSKit offers refactoring operations to apply JATS/BITS FPIs (formal public identifiers) to documents as well as to rewrite ID values (and references to them) in XML files according to a logic appropriate for JATS (or BITS).
 
 ### Prototype EPUB3 production
 
