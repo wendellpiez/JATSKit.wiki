@@ -7,6 +7,7 @@ This punchlist describes current work in the `develop` branch.
 Not done:
 
 - [ ] Collect requirements for a "best practice" Schematron (e.g. migrating @pub-type etc.)?
+  - [ ] Would rather call this a "recognized usage pattern" or sth
 - [ ] Framework signature to avoid oXygen warning popup when installing?
 - [ ] Element coverage assessment (when DTDs are ready)
   - [ ] Insert XProc event log pipeline?
