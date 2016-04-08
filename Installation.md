@@ -4,7 +4,7 @@ Updated for v1.1!
 
 ## How to install JATSKit
 
-Two methods are available. Which is better for you depends on you.
+At least two methods are available. Which is better for you depends on you.
 
 ### Install as oXygen framework Add-on
 
@@ -12,13 +12,27 @@ This is a good way to go if you wish oXygen to be able to receive updates to the
 
 In oXygen *Help > Install New Add-ons*, into "Show Add-ons from:" type the URL
 
-https://github.com/wendellpiez/JATSKit/raw/develop/oXygenJATSframework.xml
+    https://github.com/wendellpiez/JATSKit/raw/develop/oXygenJATSframework.xml
 
 JATSKit should appear as an add-on. JATSKit was (most recently) tested with oXygen 17.1 but it should "degrade gracefully" to older versions of oXygen, so don't hesitate to try it. (Just be aware some features may be missing or may fail. It will not harm your oXygen or your data.)
 
+Having checked the box for JATSKit, you will proceed through a short series of screens asking you to accept the license agreement.
+
+You will also experience a hiccup when it is announced that "Not all selected Add-ons have valid signatures" etc. etc. Ignore this warning. **Continue Anyway**.
+
+#### Note on the license
+
+As the lead developer understands it (IANAL) the Apache 2.0 license essentially prohibits you from claiming IP over JATSKit or its parts but leaves you free to reuse and modify it as well as to share your modifications; of course contributors to JATSKit, or to its core components, in the past have included the US National Library of Medicine (NCBI); Mulberry Technologies, Inc.; Syncro Soft (developers of oXygen); and others including members of the community. It is to be hoped and encouraged that future developers will be inspired to do the same, and share alike.
+
+If you wish to help improve future versions of JATSKit see the [Contributing] page.
+
 ### Old-fashioned file copying
 
-If you don't like things to to be this automated, download and unzip the distribution and copy it into the frameworks folder of your oXygen installation. Or copy it to the folder of your choice and add this folder (the parent folder of the unpacked directory) to your Additional frameworks directories in oXygen (see *Options > Preferences > Document Type Association > Locations*).
+If you don't like things to to be this automated, download and unzip the distribution and copy it into the frameworks folder of your oXygen installation. (Rename it to `JATSKit` if it has come with another name.) Or copy it to the folder of your choice and add this folder (the parent folder of the unpacked directory) to your **Additional frameworks directories** in oXygen (see *Options > Preferences > Document Type Association > Locations*).
+
+### Really old-fashioned ransacking
+
+oXygen makes it easy to extend or branch frameworks (feel free), so you should not have to break JATSKitit open and steal its guts for reuse elsewhere. But you are free to do so. JATSKit is distributed with the intention that it be modified, supplemented and improved for local use.
 
 ## Running with JATSKit
 
