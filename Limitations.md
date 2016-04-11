@@ -44,4 +44,6 @@ As described in the [[DTD Versions]] page, JATSKit can be extended to include ot
 
 In general, graphic files are expected to be one of JPEG (named `*.jpg` or `*.jpeg`) or PNG (named `*.png`) or SVG (named `*.svg`). When generating EPUBs and mock ebooks, image files are consolidated into one subdirectory, and name clashes are not managed. To avoid problems, image files should all have unique names (not only addresses).
 
+Support for other kinds of external media, or for any attached or associated files in other formats, is also expected to be an area for local extension.
+
 JATSKit is provided without warranty, but it is also easily extensible and customizable. See [[Contributing]].
