@@ -1,6 +1,6 @@
 # Installation
 
-Updated for v1.1!
+Updated for v1.1.
 
 ## How to install JATSKit
 
@@ -14,7 +14,7 @@ In oXygen *Help > Install New Add-ons*, into "Show Add-ons from:" paste the URL
 
     https://github.com/wendellpiez/JATSKit/raw/master/oXygenJATSframework.xml
 
-Alternatively, if you want the current development version (which could be ahead of 'master'):
+Alternatively, if you want the current development version (which could be ahead of `master`):
 
     https://github.com/wendellpiez/JATSKit/raw/master/oXygenJATSframework.xml
 
