@@ -8,7 +8,7 @@ At least two methods are available. Which is better for you depends on you.
 
 ### Install as oXygen framework Add-on
 
-This is a good way to go if you wish oXygen to be able to receive updates to the JATS framework, or to restore the framework after an oXygen upgrade.
+This is a good way to go if you wish oXygen to be able to receive updates to the JATS framework, or to provide for restoring the framework after an oXygen upgrade.
 
 In oXygen *Help > Install New Add-ons*, into "Show Add-ons from:" paste the URL
 
@@ -16,7 +16,7 @@ In oXygen *Help > Install New Add-ons*, into "Show Add-ons from:" paste the URL
 
 Alternatively, if you want the current development version (which could be ahead of `master`):
 
-    https://github.com/wendellpiez/JATSKit/raw/master/oXygenJATSframework.xml
+    https://github.com/wendellpiez/JATSKit/raw/develop/oXygenJATSframework.xml
 
 JATSKit should appear as an add-on. JATSKit was (most recently) tested with oXygen 17.1 but it should "degrade gracefully" to older versions of oXygen, so don't hesitate to try it. (Just be aware some features may be missing or may fail. It will not harm your oXygen or your data.)
 
