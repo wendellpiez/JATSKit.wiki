@@ -18,7 +18,7 @@ Alternatively, if you want the current development version (which could be ahead
 
     https://github.com/wendellpiez/JATSKit/raw/develop/oXygenJATSframework.xml
 
-JATSKit should appear as an add-on. JATSKit was (most recently) tested with oXygen 17.1 but it should "degrade gracefully" to older versions of oXygen, so don't hesitate to try it. (Just be aware some features may be missing or may fail. It will not harm your oXygen or your data.)
+Upon your entering this, JATSKit should appear as an add-on. JATSKit was (most recently) tested with oXygen 17.1 but it should "degrade gracefully" to older versions of oXygen, so don't hesitate to try it. (Just be aware some features may be missing or may fail. It will not harm your oXygen or your data.)
 
 Having checked the box for JATSKit, you will proceed through a short series of screens asking you to accept the license agreement.
 
