@@ -44,10 +44,10 @@ One way of doing this is to fork the entire installation into your own git insta
 
 ### Really old-fashioned ransacking
 
-oXygen makes it easy to extend or branch frameworks (feel free), so you should not have to break JATSKitit open and steal its internals for reuse elsewhere. But you are free to do so. JATSKit is distributed with the intention that it be modified, supplemented and improved for local use.
+oXygen makes it easy to extend or branch frameworks (feel free), so you should not have to break JATSKit open and steal its internals for reuse elsewhere. But you are free to do so. JATSKit is distributed with the intention that it be modified, supplemented and improved for local use.
 
 ## Running with JATSKit
 
 Once the framework is available in oXygen, oXygen will recognize as JATS any document whose `DOCTYPE` declaration (in the document prolog) includes an FPI (Formal Public Identifier) identified with the framework. (See the page [DTD versions](../DTD-Versions) for more specific info.) While the list of associated document types is limited in the general distribution, it can easily be supplemented with bindings for your own DTD by extending the framework, as described on that page.
 
-When a document is recognized as associated with the main JATSKit framework or one of its extensions, oXygen will make the framework's various features (including display stylesheets, transformation scenarios, inline documentation etc.) available. Other features, such as refactoring stylesheets, may be available to any document. (See the one that assigns the Blue FPI to any document in your system, for example.) In addition, you will be able to tell it is working since "JATSKit" menu items will appear in these various places.
+When a document is recognized as associated with the main JATSKit framework or one of its extensions, oXygen will make the framework's various features available (including display stylesheets, transformation scenarios, and inline documentation among others). Other features, such as refactoring stylesheets, may be available to any document in oXygen when the framework is installed. (See the one that assigns the Blue FPI to any document in your system, for example.) In addition, you will be able to tell the framework is working since **JATS** or **JATSKit** menu items will appear in various places.
