@@ -40,11 +40,11 @@ These options make it easier to develop local customizations that "layer" and im
 
 Please fork! JATSKit comes with no warranty and its JATS usage semantics have been prescribed, mandated or indeed condoned by no one. It has no authority of its own. It is most useful to those willing to provide local authority and to maintain and modify it on that basis.
 
-One way of doing this is to fork the entire installation into your own git installation and then installing using the same method as described above, except with your own configuration.
+One way of doing this is to fork the entire installation into a local copy using git, and then installing using the same method as described above, except pointing to your own files and configuration.
 
 ### Really old-fashioned ransacking
 
-oXygen makes it easy to extend or branch frameworks (feel free), so you should not have to break JATSKit open and steal its internals for reuse elsewhere. But you are free to do so. JATSKit is distributed with the intention that it be modified, supplemented and improved for local use.
+oXygen makes it easy to extend or branch frameworks (as just described), so you should not have to break JATSKit open and steal its internals for reuse elsewhere. But you are free to do so. JATSKit is distributed with the intention that it be modified, supplemented and improved for local use.
 
 ## Running with JATSKit
 
