@@ -25,7 +25,15 @@ The current version of the framework has been developed and tested with oXygen 1
 
 ## How to install it
 
-GOTO [[Installation]]
+In oXygen Help > Install New Add-ons, into "Show Add-ons from:" paste the URL
+
+```
+https://github.com/wendellpiez/JATSKit/raw/master/oXygenJATSframework.xml
+```
+
+Please persevere, agreeing to license terms and to the installation of an unsigned add-on. Note that this is an open source project whose code base is open for your inspection. (Do not ordinarily accept unsigned add-ons!)
+
+Or: GOTO [[Installation]]
 
 ## What's in it
 
