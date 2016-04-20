@@ -2,9 +2,9 @@
 
 JATSKit is a volunteer community project that comes without warranty or support. However, support is available.
 
-Working with JATSKit entails working with the XML stack of technologies specifically as they is embedded and integrated into oXygen XML Editor (or Author). JATSKit is the framework while oXygen is the platform. (oXygen integrates a number of robust third-party applications including [Saxon](http://www.saxonica.com), various libraries from [the Apache Software Foundation](http://www.apache.org/), [XML Calabash](http://xmlcalabash.com) and others.) Accordingly, many questions of support for JATSKit cannot be separated from support for XML-based workflows or technologies or oXygen more generally.
+Working with JATSKit entails working with the XML stack of technologies specifically as it is implemented (integrated) in oXygen XML Editor (or Author). JATSKit is the framework while oXygen is the platform. oXygen integrates a number of robust third-party applications including [Saxon](http://www.saxonica.com), various libraries from [the Apache Software Foundation](http://www.apache.org/), [XML Calabash](http://xmlcalabash.com) and others. Accordingly, many questions of support for JATSKit cannot be separated from support for XML-based workflows or technologies or from oXygen more generally.
 
-Find support for oXygen on their excellent web site, http://www.oxygenxml.com. Among software vendors, the developers of oXygen have demonstrated over time a high level of support for both institutional customers and individual users.
+Find support for oXygen on their excellent web site, http://www.oxygenxml.com. The developers of oXygen have demonstrated over time a high level of support for both institutional customers and individual users.
 
 As a customization of oXygen, JATSKit deploys components using a number of standard or quasi-standard technologies. Among standard technologies these include (at time of writing) XML (including DTD), XSLT, CSS and XProc (all from W3C) and Schematron (ISO/IEC 19757-3:2006). JATSKit can be extended or modified by supplementing or modifying these components along with how they are invoked by the JATSKit framework -- so expertise in any of these technologies may be applied directly to JATSKit.
 
