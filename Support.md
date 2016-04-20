@@ -6,7 +6,6 @@ Working with JATSKit entails working with the XML stack of technologies specific
 
 Find support for oXygen on their excellent web site, http://www.oxygenxml.com. Among software vendors, the developers of oXygen have demonstrated over time a high level of support for both institutional customers and individual users.
 
-As a customization of oXygen, JATSKit deploys components using a number of standard or quasi-standard technologies. Among standard technologies these include (at time of writing) XML (including DTD), XSLT, CSS and XProc (all from W3C) and Schematron (ISO/IEC 19757-3:2006). JATSKit can be extended or modified by supplementing or modifying these components along with how they are invoked by the JATSKit framework.
+As a customization of oXygen, JATSKit deploys components using a number of standard or quasi-standard technologies. Among standard technologies these include (at time of writing) XML (including DTD), XSLT, CSS and XProc (all from W3C) and Schematron (ISO/IEC 19757-3:2006). JATSKit can be extended or modified by supplementing or modifying these components along with how they are invoked by the JATSKit framework -- so expertise in any of these technologies may be applied directly to JATSKit.
 
-The support you need may take the form of an extension or customization of JATSKit, or maybe you need support in developing and deploying your own customizations. In either case, this is the kind of work provided by freelance consultants as well as by vendors. Ask on [JATS-List](http://www.mulberrytech.com/JATS/JATS-List/) for recommendations.
-
+Accordingly, if the support you need takes the form of an extension or customization of JATSKit, or assistance in developing and deploying your own customizations, there are freelance consultants who can do the work, as well as vendors. Refer to a web search, make inquiries with oXygen, or ask on [JATS-List](http://www.mulberrytech.com/JATS/JATS-List/) for recommendations.
